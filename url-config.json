@@ -1,5 +1,27 @@
 [
   {
-    "url": "https://myprojectcreatorbot.github.io/br116/"
+    "region": "CIS",
+    "cdnUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "cdnBackupUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "apiUsername": "",
+    "apiBackupUsername": "",
+    "apiPassword": "",
+    "apiBackupPassword": "",
+    "donateUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "donate2ApiUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "paymentMarketVerificationUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "paymentRustoreVerificationUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "serverRules": "https://myprojectcreatorbot.github.io/br116/",
+    "registrationSite": "https://myprojectcreatorbot.github.io/br116/",
+    "registrationService": "https://myprojectcreatorbot.github.io/br116/",
+    "characterService": "https://myprojectcreatorbot.github.io/br116/",
+    "telegramUrl": "https://t.me",
+    "telegramBotUrl": "https://t.me",
+    "vkUrl": "https://vk.com",
+    "discordUrl": "https://discord.com",
+    "policyUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "offerUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "dataPolicyUrl": "https://myprojectcreatorbot.github.io/br116/",
+    "cdnAudioUrl": "https://myprojectcreatorbot.github.io/br116/"
   }
 ]
