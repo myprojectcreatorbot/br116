@@ -3,5 +3,10 @@
   "isEnabled": false,
   "enabled": false,
   "isUpdateManagerEnabled": false,
-  "update_manager_enabled": false
+  "update_manager_enabled": false,
+  "ClosedBetaTest2": false,
+  "Release": false,
+  "Production": false,
+  "rollout_percentage": 0,
+  "rolloutPercentage": 0
 }
