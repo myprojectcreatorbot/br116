@@ -1,12 +1,19 @@
 {
+  "flags": [
+    {
+      "name": "update_manager",
+      "enabled": false,
+      "branch": "none",
+      "ab_test": {
+        "enabled": false,
+        "percentage": 0
+      }
+    }
+  ],
+  "update_manager": {
+    "enabled": false,
+    "branch": "none"
+  },
   "is_enabled": false,
-  "isEnabled": false,
-  "enabled": false,
-  "isUpdateManagerEnabled": false,
-  "update_manager_enabled": false,
-  "ClosedBetaTest2": false,
-  "Release": false,
-  "Production": false,
-  "rollout_percentage": 0,
-  "rolloutPercentage": 0
+  "enabled": false
 }
