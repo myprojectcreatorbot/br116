@@ -5,5 +5,12 @@
   "hash": "8357a109",
   "version": 1597,
   "patches": [],
-  "files": []
+  "files": [
+    {
+      "path": "files.json",
+      "link": "https://github.io",
+      "filesize": 1,
+      "hash": "8357a109"
+    }
+  ]
 }
