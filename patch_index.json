@@ -1,16 +1,9 @@
 {
   "hash_commit": "8357a109",
   "link": "https://myprojectcreatorbot.github.io/br116/",
-  "filesize": 1,
-  "crc_xxhashct": 1,
+  "filesize": 0,
+  "crc_xxhashct": 0,
   "version": 1597,
   "patches": [],
-  "files": [
-    {
-      "path": "files.json",
-      "link": "https://myprojectcreatorbot.github.io/br116/",
-      "filesize": 1,
-      "crc_xxhashct": 1
-    }
-  ]
+  "files": []
 }
