@@ -1,12 +1,9 @@
 [
   {
-    "name": "Grozny",
-    "color": "FF0000",
-    "dopname": "X2",
-    "maxonline": 100,
-    "online": 1,
+    "maxonline": "1300",
+    "key": "1",
+    "name": "GROZNY",
     "ip": "5.182.4.101",
-    "port": 4661,
-    "id": 1
+    "port": "4661"
   }
 ]
